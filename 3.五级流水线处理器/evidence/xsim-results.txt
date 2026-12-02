@@ -1,0 +1,45 @@
+Vivado 2025.2 XSim behavioral simulation (pipeline.xpr)
+Selected lines from the actual run:
+
+VERIFY tb_pipeline_hazard
+TEST PASS: cycles=44 stall=1 MEM=10 WB=12 dual=7 x0=1 BEQ=1 JAL=1
+VERIFY tb_pipeline_rv32i
+[PASS] simple cycles=55 a0=00c0ffee
+[PASS] add cycles=511 a0=00c0ffee
+[PASS] addi cycles=270 a0=00c0ffee
+[PASS] and cycles=531 a0=00c0ffee
+[PASS] andi cycles=226 a0=00c0ffee
+[PASS] auipc cycles=79 a0=00c0ffee
+[PASS] beq cycles=359 a0=00c0ffee
+[PASS] bge cycles=395 a0=00c0ffee
+[PASS] bgeu cycles=420 a0=00c0ffee
+[PASS] blt cycles=359 a0=00c0ffee
+[PASS] bltu cycles=384 a0=00c0ffee
+[PASS] bne cycles=363 a0=00c0ffee
+[PASS] jal cycles=75 a0=00c0ffee
+[PASS] jalr cycles=155 a0=00c0ffee
+[PASS] lb cycles=275 a0=00c0ffee
+[PASS] lbu cycles=275 a0=00c0ffee
+[PASS] lh cycles=287 a0=00c0ffee
+[PASS] lhu cycles=294 a0=00c0ffee
+[PASS] lui cycles=81 a0=00c0ffee
+[PASS] lw cycles=297 a0=00c0ffee
+[PASS] or cycles=534 a0=00c0ffee
+[PASS] ori cycles=233 a0=00c0ffee
+[PASS] sb cycles=470 a0=00c0ffee
+[PASS] sh cycles=523 a0=00c0ffee
+[PASS] sll cycles=539 a0=00c0ffee
+[PASS] slli cycles=269 a0=00c0ffee
+[PASS] slt cycles=505 a0=00c0ffee
+[PASS] slti cycles=265 a0=00c0ffee
+[PASS] sltiu cycles=265 a0=00c0ffee
+[PASS] sltu cycles=505 a0=00c0ffee
+[PASS] sra cycles=558 a0=00c0ffee
+[PASS] srai cycles=284 a0=00c0ffee
+[PASS] srl cycles=552 a0=00c0ffee
+[PASS] srli cycles=278 a0=00c0ffee
+[PASS] sub cycles=503 a0=00c0ffee
+[PASS] sw cycles=530 a0=00c0ffee
+[PASS] xor cycles=533 a0=00c0ffee
+[PASS] xori cycles=235 a0=00c0ffee
+RV32I SUMMARY: 38/38 PASS
